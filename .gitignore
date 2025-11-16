@@ -1,0 +1,5 @@
+node_modules/
+uploads/
+trackdata.db
+*.log
+.DS_Store
